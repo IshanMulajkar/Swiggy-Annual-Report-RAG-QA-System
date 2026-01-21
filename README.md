@@ -251,4 +251,4 @@ For issues or questions:
 3. Run `python test_pipeline.py` to diagnose issues
 
 **Version**: 1.0.0  
-**Last Updated**: 2024
+**Last Updated**: Jan 2026
